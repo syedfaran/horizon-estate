@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HORIZON ESTATE — Architectural Real Estate &amp; Investments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <!-- Top Header / White Canvas Band -->
+    <div class="surface-white">
+      <header class="site-header container">
+        <a href="#" class="brand-mark" aria-label="Horizon Estate Home">
+          <span>HORIZON</span>
+          <span>ESTATE</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <div class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-link"
+              popovertarget="nav-properties-menu"
+              aria-haspopup="true"
+            >
+              Properties
+              <svg class="icon-chevron" viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M3 4.5L6 7.5L9 4.5" fill="none" stroke="currentColor" stroke-width="1.3" />
+              </svg>
+            </button>
+            <div id="nav-properties-menu" popover class="nav-popover">
+              <button type="button" data-nav-category="buy">Buy residential</button>
+              <button type="button" data-nav-category="rent">Rent luxury</button>
+              <button type="button" data-nav-category="new-developments">New developments</button>
+              <button type="button" data-nav-category="commercial">Commercial properties</button>
+            </div>
+          </div>
+
+          <button type="button" class="nav-link" data-open-modal="mortgage-dialog">
+            Mortgage <span class="badge-new">New</span>
+          </button>
+
+          <a href="#process" class="nav-link">Company</a>
+
+          <div class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-link"
+              popovertarget="nav-careers-menu"
+              aria-haspopup="true"
+            >
+              Careers
+              <svg class="icon-chevron" viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M3 4.5L6 7.5L9 4.5" fill="none" stroke="currentColor" stroke-width="1.3" />
+              </svg>
+            </button>
+            <div id="nav-careers-menu" popover class="nav-popover">
+              <a href="#agents">Join our advisory team</a>
+              <button type="button" data-open-modal="consultation-dialog">Partner broker program</button>
+            </div>
+          </div>
+
+          <a href="#investments" class="nav-link">Blog</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="btn-outline btn-post-property"
+            data-open-modal="post-property-dialog"
+          >
+            <svg class="icon-14" viewBox="0 0 16 16" aria-hidden="true">
+              <path
+                d="M8 10V2.5M8 2.5L5 5.5M8 2.5L11 5.5M3 10.5V13H13V10.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.3"
+                stroke-linecap="square"
+              />
+            </svg>
+            <span>Post a property</span>
+          </button>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            aria-label="Open menu"
+            popovertarget="mobile-nav-drawer"
+          >
+            <svg class="icon-20" viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M3 6H17M3 10H17M3 14H17" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div id="mobile-nav-drawer" popover class="mobile-drawer">
+        <div class="mobile-drawer-head">
+          <span class="brand-mark"><span>HORIZON</span><span>ESTATE</span></span>
+          <button type="button" class="icon-btn" popovertarget="mobile-nav-drawer" popovertargetaction="hide" aria-label="Close menu">✕</button>
+        </div>
+        <div class="mobile-drawer-links">
+          <a href="#properties" data-close-drawer>Properties</a>
+          <button type="button" data-open-modal="mortgage-dialog" data-close-drawer>
+            Mortgage <span class="badge-new">New</span>
+          </button>
+          <a href="#process" data-close-drawer>Company</a>
+          <a href="#agents" data-close-drawer>Expert agents</a>
+          <a href="#investments" data-close-drawer>Investments</a>
+          <button type="button" class="btn-primary" data-open-modal="post-property-dialog" data-close-drawer>
+            Post a property
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <section class="hero container">
+        <div class="hero-top">
+          <div class="hero-heading-col">
+            <h1 class="hero-title">Find a place you<br />will call home</h1>
+            <button
+              type="button"
+              class="btn-primary btn-book-call"
+              data-open-modal="consultation-dialog"
+              data-modal-subject="Schedule a private advisory call"
+            >
+              Book a call
+            </button>
+          </div>
+          <p class="hero-blurb">
+            With us you will find not just accommodation, but a place where your new life begins,
+            full of cosiness and possibilities.
+          </p>
+        </div>
+
+        <div class="hero-media-wrap">
+          <img
+            src="./images/hero-villa.jpg"
+            alt="Sleek dark cantilevered architectural home with glass balcony and driveway coupe"
+            class="hero-image parallax-hero-img"
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+    </div>
+
+    <!-- Main Off-White Canvas (#F7F7F7) -->
+    <main class="surface-canvas">
+      <!-- Section 2: Search, Filter Bar & Properties Grid -->
+      <section id="properties" class="section-block container">
+        <div class="section-header-split reveal-on-scroll">
+          <h2 class="section-title">We help you find the<br />home that will be yours</h2>
+          <p class="section-blurb">
+            Our projects are about harmony, style and care that everyone lives in what is really
+            important to them.
+          </p>
+        </div>
+
+        <div class="filter-panel reveal-on-scroll" role="region" aria-label="Property search filters">
+          <div class="filter-tabs" role="tablist" aria-label="Property category">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-category="buy">
+              Buy
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="rent">
+              Rent
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="new-developments">
+              New developments
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="commercial">
+              Commercial properties
+            </button>
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-selects">
+              <label class="select-wrap">
+                <span class="sr-only">Country</span>
+                <select id="filter-country" aria-label="Country">
+                  <option value="all">All countries</option>
+                  <option value="USA">USA</option>
+                  <option value="Caribbean">Caribbean</option>
+                  <option value="Portugal">Portugal</option>
+                  <option value="Mexico">Mexico</option>
+                  <option value="Greece">Greece</option>
+                  <option value="Italy">Italy</option>
+                  <option value="Spain">Spain</option>
+                </select>
+              </label>
+
+              <label class="select-wrap">
+                <span class="sr-only">Property status</span>
+                <select id="filter-type" aria-label="Property type">
+                  <option value="all">New property</option>
+                  <option value="Resale">Resale</option>
+                  <option value="Pre-sale">Pre-sale</option>
+                  <option value="Furnished">Furnished</option>
+                  <option value="Commercial">Commercial</option>
+                  <option value="Hospitality">Hospitality</option>
+                </select>
+              </label>
+
+              <label class="select-wrap">
+                <span class="sr-only">Price range</span>
+                <select id="filter-price" aria-label="Price range">
+                  <option value="all">$280,000–$500,000</option>
+                  <option value="0-300000">Up to $300,000</option>
+                  <option value="280000-500000">$280,000–$500,000</option>
+                  <option value="400000-9999999">$400,000+</option>
+                  <option value="0-10000">Monthly Leases</option>
+                </select>
+              </label>
+
+              <label class="select-wrap">
+                <span class="sr-only">Size in square meters</span>
+                <select id="filter-size" aria-label="Property size">
+                  <option value="all">All sizes (m²)</option>
+                  <option value="0-250">Up to 250 m²</option>
+                  <option value="250-400">250–400 m²</option>
+                  <option value="400-9999">400+ m²</option>
+                </select>
+              </label>
+            </div>
+
+            <div id="more-options-panel" class="more-options-panel" hidden>
+              <label class="select-wrap">
+                <span class="sr-only">Minimum bedrooms</span>
+                <select id="filter-beds" aria-label="Bedrooms">
+                  <option value="all">Any bedrooms</option>
+                  <option value="3">3+ beds</option>
+                  <option value="4">4+ beds</option>
+                  <option value="6">6+ beds</option>
+                </select>
+              </label>
+
+              <label class="select-wrap">
+                <span class="sr-only">Floors</span>
+                <select id="filter-floors" aria-label="Floors">
+                  <option value="all">Any floors</option>
+                  <option value="1">1 floor</option>
+                  <option value="2">2+ floors</option>
+                  <option value="3">3+ floors</option>
+                </select>
+              </label>
+
+              <label class="input-wrap">
+                <span class="sr-only">Search keyword</span>
+                <input
+                  id="filter-query"
+                  type="search"
+                  placeholder="Search city or villa name..."
+                  aria-label="Search city or villa name"
+                />
+              </label>
+            </div>
+
+            <div class="filter-actions">
+              <button type="button" id="toggle-more-options" class="btn-ghost-inline" aria-expanded="false">
+                <span id="more-options-icon">+</span> More options
+              </button>
+
+              <div class="filter-actions-right">
+                <button type="button" id="clear-filters" class="btn-ghost-inline btn-clear">
+                  <svg class="icon-14" viewBox="0 0 16 16" aria-hidden="true">
+                    <path
+                      d="M3.5 4.5H12.5M6 4.5V3H10V4.5M5 4.5L5.5 13H10.5L11 4.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.2"
+                    />
+                  </svg>
+                  Clear filters
+                </button>
+                <button type="button" id="show-properties-btn" class="btn-primary">
+                  Show properties
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subsection-head">
+          <h3 id="properties-heading" class="subsection-title">New properties</h3>
+          <span id="properties-count" class="results-count" aria-live="polite"></span>
+        </div>
+
+        <div id="properties-grid" class="properties-grid"></div>
+      </section>
+
+      <!-- Section 3: Interactive 4-Step Process Module -->
+      <section id="process" class="section-block container">
+        <div class="section-header-split reveal-on-scroll">
+          <h2 class="section-title">See what we offer<br />and how it works</h2>
+          <p class="section-blurb">
+            Virtual tours, curated listings, and expert guidance — everything you need to explore
+            and buy with confidence.
+          </p>
+        </div>
+
+        <div class="process-grid reveal-on-scroll">
+          <div class="process-card">
+            <div class="process-card-top">
+              <h3 id="process-step-title" class="process-step-title">Property selection</h3>
+              <p id="process-step-desc" class="process-step-desc">
+                Agent provides a tailored list of verified listings. Includes photos, 3D tours, and
+                offline/online viewings.
+              </p>
+              <button
+                type="button"
+                class="btn-outline"
+                data-open-modal="consultation-dialog"
+                data-modal-subject="Get a tailored property consultation"
+              >
+                Get consultation
+              </button>
+            </div>
+
+            <div class="process-steps-list" role="tablist" aria-label="Buying process steps">
+              <!-- Populated dynamically from PROCESS_STEPS -->
+            </div>
+          </div>
+
+          <div class="process-media-frame">
+            <img
+              id="process-image"
+              src="./images/process-home.jpg"
+              alt="Modern white and black cantilevered architectural home"
+              class="process-image"
+            />
+            <div class="floorplan-inset" aria-label="Architectural floorplan preview">
+              <svg viewBox="0 0 220 130" class="floorplan-svg" aria-hidden="true">
+                <rect x="8" y="10" width="204" height="106" fill="none" stroke="#111111" stroke-width="1.2" />
+                <line x1="78" y1="10" x2="78" y2="78" stroke="#111111" stroke-width="1" />
+                <line x1="78" y1="54" x2="148" y2="54" stroke="#111111" stroke-width="1" />
+                <line x1="148" y1="10" x2="148" y2="116" stroke="#111111" stroke-width="1" />
+                <line x1="8" y1="78" x2="112" y2="78" stroke="#111111" stroke-width="1" />
+                <path d="M112 78 A18 18 0 0 1 130 96" fill="none" stroke="#888888" stroke-width="0.9" stroke-dasharray="2 2" />
+                <rect x="16" y="18" width="46" height="24" fill="none" stroke="#888888" stroke-width="0.8" />
+                <rect x="160" y="22" width="40" height="36" fill="none" stroke="#888888" stroke-width="0.8" />
+                <rect x="160" y="72" width="40" height="32" fill="none" stroke="#888888" stroke-width="0.8" />
+                <text x="16" y="104" font-size="7" fill="#666666" font-family="Inter, sans-serif">LIVING · 68m²</text>
+                <text x="162" y="44" font-size="6.5" fill="#666666" font-family="Inter, sans-serif">SUITE</text>
+                <text x="86" y="34" font-size="6.5" fill="#666666" font-family="Inter, sans-serif">ATRIUM</text>
+              </svg>
+              <div class="floorplan-meta">
+                <span id="floorplan-label">GROUND LEVEL · ARCHITECTURAL PLAN</span>
+                <span id="floorplan-code">HE-02 · 400 m² · 1:100</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Expert Agents Carousel -->
+      <section id="agents" class="section-block container">
+        <div class="subsection-head reveal-on-scroll">
+          <h2 class="subsection-title-lg">Expert agents</h2>
+          <div class="carousel-controls">
+            <button type="button" id="agents-prev" class="carousel-btn" aria-label="Previous agents">
+              <svg class="icon-14" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M10 3.5L5.5 8L10 12.5" fill="none" stroke="currentColor" stroke-width="1.4" />
+              </svg>
+            </button>
+            <button type="button" id="agents-next" class="carousel-btn" aria-label="Next agents">
+              <svg class="icon-14" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M6 3.5L10.5 8L6 12.5" fill="none" stroke="currentColor" stroke-width="1.4" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="agents-track" class="agents-track reveal-on-scroll" tabindex="0" aria-label="Expert agents"></div>
+      </section>
+
+      <!-- Section 5: Reliable Facilities KPIs & Investment Offers -->
+      <section id="investments" class="section-block container">
+        <div class="section-header-split reveal-on-scroll">
+          <h2 class="section-title">Reliable facilities<br />for stable investments</h2>
+          <div class="section-blurb-stack">
+            <p class="section-blurb">
+              Our assets are not just square meters, it's an opportunity for your capital to work
+              for you.
+            </p>
+            <p class="section-blurb">
+              We carefully select the best investment offers for our clients.
+            </p>
+          </div>
+        </div>
+
+        <div id="kpi-grid" class="kpi-grid reveal-on-scroll"></div>
+
+        <div class="subsection-head invest-subhead">
+          <h3 class="subsection-title">Offers for investment</h3>
+        </div>
+
+        <div id="investments-list" class="investments-list"></div>
+      </section>
+
+      <!-- Section 6: Smart Selection CTA Card -->
+      <section class="section-block container">
+        <div class="cta-banner reveal-on-scroll">
+          <div class="cta-banner-copy">
+            <h2 class="section-title">Smart selection<br />of premium real estate</h2>
+            <p class="cta-banner-desc">
+              We offer a selection of premium real estate — from modern villas to historical
+              residences — each chosen for its architectural integrity, location, and long-term
+              value.
+            </p>
+            <div class="cta-banner-actions">
+              <a href="#properties" class="btn-primary">Explore properties</a>
+              <button
+                type="button"
+                class="btn-outline"
+                data-open-modal="consultation-dialog"
+                data-modal-subject="Schedule a private portfolio consultation"
+              >
+                Get consultation
+              </button>
+            </div>
+          </div>
+
+          <div class="cta-collage" aria-hidden="true">
+            <img src="./images/prop-island.jpg" alt="" class="cta-photo-back" />
+            <img src="./images/invest-azura.jpg" alt="Sunlit luxury coastal residence" class="cta-photo-front" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Section 7 & 8: Trustpilot Strip & Minimalist Footer -->
+    <footer class="site-footer surface-white">
+      <div class="container">
+        <div class="trustpilot-row">
+          <h2 class="footer-statement">
+            We help you discover and own the<br />world's finest real estate
+          </h2>
+
+          <div class="trustpilot-block" aria-label="Trustpilot rating 5 out of 5 across 1280 reviews">
+            <div class="trustpilot-logo">
+              <svg class="trustpilot-star-mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z"
+                  fill="#00B67A"
+                />
+              </svg>
+              <span>Trustpilot</span>
+            </div>
+            <div class="trustpilot-stars-row">
+              <div class="tp-boxes" aria-hidden="true">
+                <span class="tp-box">★</span>
+                <span class="tp-box">★</span>
+                <span class="tp-box">★</span>
+                <span class="tp-box">★</span>
+                <span class="tp-box">★</span>
+              </div>
+              <span class="tp-reviews">1280 reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <a href="#" class="brand-mark">
+              <span>HORIZON</span>
+              <span>ESTATE</span>
+            </a>
+          </div>
+
+          <div class="footer-col footer-contact">
+            <a href="mailto:sales@horizone.com">sales@horizone.com</a>
+            <a href="tel:+33612345678">+33 612 34 56 78</a>
+          </div>
+
+          <div class="footer-col footer-social">
+            <a href="#instagram" data-social="Instagram">Instagram</a>
+            <a href="#facebook" data-social="Facebook">Facebook</a>
+            <a href="#x" data-social="X.com">X.com</a>
+            <a href="#linkedin" data-social="LinkedIn">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2025 Horizon Estate. All rights reserved.</span>
+          <button type="button" class="footer-legal-link" data-open-modal="privacy-dialog">
+            Privacy policy
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Native Modal Dialogs (closedby="any" + JS fallback) -->
+
+    <!-- 1. Property Detail Dialog -->
+    <dialog id="property-dialog" class="modal-dialog modal-wide" closedby="any" aria-labelledby="prop-dialog-title">
+      <div class="modal-shell">
+        <button type="button" class="modal-close" data-close-dialog aria-label="Close property details">✕</button>
+        <div id="property-dialog-body" class="property-dialog-body"></div>
+      </div>
+    </dialog>
+
+    <!-- 2. Book a Call / Consultation / Investment Dialog -->
+    <dialog id="consultation-dialog" class="modal-dialog" closedby="any" aria-labelledby="consult-dialog-title">
+      <div class="modal-shell">
+        <button type="button" class="modal-close" data-close-dialog aria-label="Close dialog">✕</button>
+        <h1 id="consult-dialog-title" class="modal-title">Book a private call</h1>
+        <p id="consult-dialog-subtitle" class="modal-subtitle">
+          Share your preferences and an advisor will reach out within 2 business hours.
+        </p>
+        <form id="consultation-form" class="modal-form">
+          <input type="hidden" id="consult-subject" value="General consultation" />
+          <label class="field-group">
+            <span>Full name</span>
+            <input type="text" id="consult-name" required placeholder="Alex Morgan" autofocus />
+          </label>
+          <label class="field-group">
+            <span>Email address</span>
+            <input type="email" id="consult-email" required placeholder="alex@company.com" />
+          </label>
+          <label class="field-group">
+            <span>Phone number</span>
+            <input type="tel" id="consult-phone" placeholder="+1 (310) 555-0192" />
+          </label>
+          <label class="field-group">
+            <span>Notes &amp; preferred viewing window</span>
+            <textarea id="consult-notes" rows="3" placeholder="Interested in coastal villas or 3D virtual tour..."></textarea>
+          </label>
+          <div class="modal-form-actions">
+            <button type="button" class="btn-outline" data-close-dialog>Cancel</button>
+            <button type="submit" class="btn-primary">Confirm request</button>
+          </div>
+        </form>
+      </div>
+    </dialog>
+
+    <!-- 3. Mortgage Calculator Dialog -->
+    <dialog id="mortgage-dialog" class="modal-dialog" closedby="any" aria-labelledby="mortgage-dialog-title">
+      <div class="modal-shell">
+        <button type="button" class="modal-close" data-close-dialog aria-label="Close mortgage calculator">✕</button>
+        <h1 id="mortgage-dialog-title" class="modal-title">Mortgage estimator</h1>
+        <p class="modal-subtitle">Estimate monthly payments for residential or investment acquisitions.</p>
+        <div class="mortgage-grid">
+          <div class="modal-form">
+            <label class="field-group">
+              <span>Property price ($): <strong id="mort-price-val">$340,000</strong></span>
+              <input type="range" id="mort-price" min="150000" max="1500000" step="10000" value="340000" autofocus />
+            </label>
+            <label class="field-group">
+              <span>Down payment (%): <strong id="mort-down-val">20%</strong></span>
+              <input type="range" id="mort-down" min="10" max="60" step="5" value="20" />
+            </label>
+            <label class="field-group">
+              <span>Interest rate (%): <strong id="mort-rate-val">5.4%</strong></span>
+              <input type="range" id="mort-rate" min="2.5" max="9.0" step="0.1" value="5.4" />
+            </label>
+            <label class="field-group">
+              <span>Term (years)</span>
+              <select id="mort-term">
+                <option value="15">15 years</option>
+                <option value="20">20 years</option>
+                <option value="30" selected>30 years</option>
+              </select>
+            </label>
+          </div>
+          <div class="mortgage-summary">
+            <span class="kpi-label">Estimated monthly payment</span>
+            <div id="mort-monthly" class="kpi-value">$1,527/mo</div>
+            <div class="mortgage-breakdown">
+              <div><span>Loan principal</span><strong id="mort-loan">$272,000</strong></div>
+              <div><span>Down payment</span><strong id="mort-down-cash">$68,000</strong></div>
+            </div>
+            <button
+              type="button"
+              class="btn-primary"
+              id="mort-apply-btn"
+            >
+              Get pre-approved
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- 4. Post a Property Dialog -->
+    <dialog id="post-property-dialog" class="modal-dialog" closedby="any" aria-labelledby="post-prop-title">
+      <div class="modal-shell">
+        <button type="button" class="modal-close" data-close-dialog aria-label="Close post property form">✕</button>
+        <h1 id="post-prop-title" class="modal-title">Post a property</h1>
+        <p class="modal-subtitle">Submit your architectural listing directly to the Horizon Estate catalog.</p>
+        <form id="post-property-form" class="modal-form">
+          <div class="form-row-2">
+            <label class="field-group">
+              <span>Property title</span>
+              <input type="text" id="post-title" required placeholder="Cliffside Glass Villa" autofocus />
+            </label>
+            <label class="field-group">
+              <span>Category</span>
+              <select id="post-category">
+                <option value="buy">Buy</option>
+                <option value="rent">Rent</option>
+                <option value="new-developments">New developments</option>
+                <option value="commercial">Commercial properties</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row-2">
+            <label class="field-group">
+              <span>Location (Country/Region/City)</span>
+              <input type="text" id="post-location" required placeholder="Portugal/Algarve/Lagos" />
+            </label>
+            <label class="field-group">
+              <span>Price (USD)</span>
+              <input type="number" id="post-price" required min="1000" value="420000" />
+            </label>
+          </div>
+          <div class="form-row-3">
+            <label class="field-group">
+              <span>Area (m²)</span>
+              <input type="number" id="post-size" required min="30" value="280" />
+            </label>
+            <label class="field-group">
+              <span>Beds</span>
+              <input type="number" id="post-beds" required min="1" value="4" />
+            </label>
+            <label class="field-group">
+              <span>Baths</span>
+              <input type="number" id="post-baths" required min="1" value="3" />
+            </label>
+          </div>
+          <div class="modal-form-actions">
+            <button type="button" class="btn-outline" data-close-dialog>Cancel</button>
+            <button type="submit" class="btn-primary">Publish listing</button>
+          </div>
+        </form>
+      </div>
+    </dialog>
+
+    <!-- 5. Privacy Policy Dialog -->
+    <dialog id="privacy-dialog" class="modal-dialog" closedby="any" aria-labelledby="privacy-title">
+      <div class="modal-shell">
+        <button type="button" class="modal-close" data-close-dialog aria-label="Close privacy policy">✕</button>
+        <h1 id="privacy-title" class="modal-title">Privacy Policy</h1>
+        <p class="modal-subtitle">Effective January 2025 · Horizon Estate Advisory</p>
+        <div class="privacy-copy">
+          <p>
+            Horizon Estate respects your privacy. Contact details submitted through consultation,
+            investment reservation, or property listing forms are used solely to coordinate private
+            viewings and advisory communications.
+          </p>
+          <p>
+            We do not sell personal information to third-party data brokers. For inquiries, write
+            to <strong>sales@horizone.com</strong>.
+          </p>
+        </div>
+        <div class="modal-form-actions">
+          <button type="button" class="btn-primary" data-close-dialog autofocus>Close</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
