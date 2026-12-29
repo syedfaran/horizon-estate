@@ -280,44 +280,54 @@ export const PROPERTIES = [
 
 export const PROCESS_STEPS = [
   {
-    id: 'request',
-    label: 'Request & requirements',
-    title: 'Request & requirements',
+    id: 'buying',
+    label: 'Property Buying Services',
+    title: 'Property Buying Services',
     description:
-      'Define your lifestyle goals, target locations, and investment parameters in a 20-minute private briefing with your dedicated advisor.',
-    image: './images/prop-serenity.jpg',
-    floorplanLabel: 'BRIEFING & CRITERIA MATRIX',
-    floorplanCode: 'HE-01 · 320 m² TARGET'
-  },
-  {
-    id: 'selection',
-    label: 'Property selection',
-    title: 'Property selection',
-    description:
-      'Agent provides a tailored list of verified listings. Includes photos, 3D tours, and offline/online viewings.',
+      'Assistance in finding, negotiating, and purchasing residential, commercial, or investment properties across Milton and the GTA, backed by thorough market research.',
     image: './images/process-home.jpg',
-    floorplanLabel: 'GROUND LEVEL · ARCHITECTURAL PLAN',
-    floorplanCode: 'HE-02 · 400 m² · 1:100'
+    floorplanLabel: '01 · RESIDENTIAL & COMMERCIAL ACQUISITION',
+    floorplanCode: 'ROD-01 · BUYER ADVISORY'
   },
   {
-    id: 'legal',
-    label: 'Legal support',
-    title: 'Legal support',
+    id: 'renovation',
+    label: 'Home Renovation Consultation',
+    title: 'Home Renovation Consultation',
     description:
-      'Full title verification, cross-border tax structuring, escrow coordination, and bilingual notary review handled end-to-end.',
+      'Expert advice and guidance on property renovation projects, including realistic budget planning, architectural design recommendations, and vetted contractor selection.',
+    image: './images/prop-serenity.jpg',
+    floorplanLabel: '02 · VALUE-ADD & RENOVATION',
+    floorplanCode: 'ROD-02 · DESIGN & BUDGET'
+  },
+  {
+    id: 'investment',
+    label: 'Real Estate Investment Analysis',
+    title: 'Real Estate Investment Analysis',
+    description:
+      'Comprehensive analysis of high-potential resale and pre-construction opportunities, complete with financial projections, cashflow modeling, and risk assessments.',
     image: './images/invest-serenity.jpg',
-    floorplanLabel: 'DEED & ESCROW VERIFICATION',
-    floorplanCode: 'HE-03 · TITLE CLEARED'
+    floorplanLabel: '03 · PORTFOLIO & IRR MODELING',
+    floorplanCode: 'ROD-03 · INVESTOR BRIEF'
   },
   {
-    id: 'transfer',
-    label: 'Key transfer',
-    title: 'Key transfer',
+    id: 'management',
+    label: 'Property Management',
+    title: 'Property Management',
     description:
-      'Seamless closing, utility onboarding, private concierge setup, and personal key handover in person or via power of attorney.',
+      'End-to-end oversight of daily rental operations, including rent collection, preventative maintenance, and tenant relations for hassle-free ownership.',
     image: './images/prop-azura.jpg',
-    floorplanLabel: 'FINAL HANDOVER & CONCIERGE',
-    floorplanCode: 'HE-04 · READY FOR MOVE-IN'
+    floorplanLabel: '04 · TURNKEY ASSET STEWARDSHIP',
+    floorplanCode: 'ROD-04 · RENTAL OPERATIONS'
+  },
+  {
+    id: 'mortgage',
+    label: 'Mortgage & Financing Help',
+    title: 'Mortgage & Financing Help',
+    description:
+      'Connecting buyers with trusted mortgage lenders, securing competitive financing terms, and advising on structuring options to make every purchase accessible.',
+    image: './images/prop-mountain.jpg',
+    floorplanLabel: '05 · LENDER & FINANCING STRATEGY',
+    floorplanCode: 'ROD-05 · CAPITAL ADVISORY'
   }
 ];
 
