@@ -3,7 +3,7 @@ import { PROPERTIES, PROCESS_STEPS, AGENTS, KPI_CHARTS, INVESTMENT_OFFERS } from
 // State
 let listings = [...PROPERTIES];
 let activeCategory = 'buy';
-let activeProcessIndex = 1; // "Property selection" active by default as in Dribbble shot
+let activeProcessIndex = 0; // First Realtor On Duty service active by default
 
 // DOM References
 const propertiesGrid = document.getElementById('properties-grid');
@@ -268,8 +268,8 @@ function renderAgents() {
         <div class="agent-photo-box">
           <img src="${agent.image}" alt="${agent.name}, ${agent.role}" class="agent-photo" />
           <div class="agent-watermark" aria-hidden="true">
-            <span>SYED</span>
-            <span>KAMRAN</span>
+            <span>REALTOR</span>
+            <span>ON DUTY</span>
           </div>
         </div>
         <div class="agent-body">
@@ -645,12 +645,13 @@ document.getElementById('post-property-form').addEventListener('submit', (e) => 
   document.getElementById('properties')?.scrollIntoView({ behavior: 'smooth' });
 });
 
-// Social links feedback
-document.querySelectorAll('[data-social]').forEach((link) => {
-  link.addEventListener('click', (e) => {
-    e.preventDefault();
-    showToast(`Horizon Estate on ${link.dataset.social}`);
-  });
+// Contact Section Form Submit
+document.getElementById('contact-form')?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = document.getElementById('contact-name').value.trim();
+  const service = document.getElementById('contact-service').value;
+  e.target.reset();
+  showToast(`Thank you ${name} — inquiry sent for ${service}`);
 });
 
 // Fallback for <dialog closedby="any"> in browsers without native support (e.g. Safari)

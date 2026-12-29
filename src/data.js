@@ -334,81 +334,70 @@ export const AGENTS = [
     image: './images/syed-kamran.png'
   },
   {
-    id: 'saad-sohail',
-    name: 'Saad Sohail',
-    role: 'Real Estate Analyst & Partner',
-    rating: '4.9',
-    reviews: 95,
-    phoneDisplay: '(647) 403-7979',
-    phoneFull: '(647) 403-7979',
-    email: 'syed.kamran@century21.ca',
-    image: './images/agent-marcus.jpg'
-  },
-  {
-    id: 'olivia-barnes',
-    name: 'Olivia Barnes',
-    role: 'Real estate agent',
+    id: 'asif-shahzad',
+    name: 'Asif Shahzad',
+    role: 'Realtor · Century 21 Green Realty',
     rating: '5.0',
-    reviews: 120,
-    phoneDisplay: '+1 (213) 555-...',
-    phoneFull: '+1 (213) 555-0194',
-    email: 'olivia.barnes@horizone.com',
-    image: './images/agent-olivia.jpg'
+    reviews: 138,
+    phoneDisplay: '(647) 848-5555',
+    phoneFull: '(647) 848-5555',
+    email: 'asif.shahzad@c21.ca',
+    image: './images/agent-asif.png'
   },
   {
-    id: 'carlos-garcia',
-    name: 'Carlos Garcia',
-    role: 'Commercial real estate expert',
+    id: 'inam-sherwani',
+    name: 'Inam Sherwani',
+    role: 'Realtor · Century 21 Green Realty',
     rating: '4.9',
-    reviews: 86,
-    phoneDisplay: '+1 (416) 555-...',
-    phoneFull: '+1 (416) 555-0142',
-    email: 'carlos.garcia@horizone.com',
-    image: './images/agent-carlos.jpg'
+    reviews: 112,
+    phoneDisplay: '(647) 848-5555',
+    phoneFull: '(647) 848-5555',
+    email: 'inam90@gmail.com',
+    image: './images/agent-inam.png'
   },
   {
-    id: 'avi-chen',
-    name: 'Avi Chen',
-    role: 'Real estate broker',
-    rating: '4.7',
-    reviews: 88,
-    phoneDisplay: '+1 (408) 555-...',
-    phoneFull: '+1 (408) 555-0177',
-    email: 'avi.chen@horizone.com',
-    image: './images/agent-avi.jpg'
-  },
-  {
-    id: 'marcus-lee',
-    name: 'Marcus Lee',
-    role: 'Real estate agent',
-    rating: '4.5',
-    reviews: 76,
-    phoneDisplay: '+1 (917) 555-...',
-    phoneFull: '+1 (917) 555-0138',
-    email: 'marcus.lee@horizone.com',
-    image: './images/agent-marcus.jpg'
-  },
-  {
-    id: 'elena-vance',
-    name: 'Elena Vance',
-    role: 'Luxury villa specialist',
+    id: 'shahzad-anjum',
+    name: 'Shahzad Anjum',
+    role: 'Realtor · Milton Luxury Homes',
     rating: '4.9',
-    reviews: 104,
-    phoneDisplay: '+33 6 12 34 ...',
-    phoneFull: '+33 6 12 34 89 10',
-    email: 'elena.vance@horizone.com',
-    image: './images/agent-elena.jpg'
+    reviews: 98,
+    phoneDisplay: '(647) 848-5555',
+    phoneFull: '(647) 848-5555',
+    email: 'shahzad.anjum@century21.ca',
+    image: './images/agent-shahzad.png'
   },
   {
-    id: 'julian-mercer',
-    name: 'Julian Mercer',
-    role: 'Investment portfolio director',
+    id: 'muhammad-khurram',
+    name: 'Muhammad Khurram',
+    role: 'Realtor · Century 21 Green Realty',
+    rating: '4.9',
+    reviews: 94,
+    phoneDisplay: '(647) 848-5555',
+    phoneFull: '(647) 848-5555',
+    email: 'muhammad.khurram@century21.ca',
+    image: './images/agent-khurram.png'
+  },
+  {
+    id: 'haris-naz',
+    name: 'Haris Naz',
+    role: 'Realtor · Century 21 Green Realty',
     rating: '4.8',
-    reviews: 92,
-    phoneDisplay: '+44 20 7946 ...',
-    phoneFull: '+44 20 7946 0821',
-    email: 'julian.mercer@horizone.com',
-    image: './images/agent-carlos.jpg'
+    reviews: 86,
+    phoneDisplay: '(647) 848-5555',
+    phoneFull: '(647) 848-5555',
+    email: 'haris.naz@century21.ca',
+    image: './images/agent-haris.png'
+  },
+  {
+    id: 'abdul-jabar-anjum',
+    name: 'Abdul Jabar Anjum',
+    role: 'Realtor · Century 21 Green Realty',
+    rating: '4.8',
+    reviews: 79,
+    phoneDisplay: '(647) 848-5555',
+    phoneFull: '(647) 848-5555',
+    email: 'abduljabbar.anjum@century21.ca',
+    image: './images/agent-jabbar.png'
   }
 ];
 
